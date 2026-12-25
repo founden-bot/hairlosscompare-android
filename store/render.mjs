@@ -11,7 +11,7 @@ const base = `*{margin:0;box-sizing:border-box}body{background:#0F766E;color:#ff
 const phone = (f, words) => `<style>${base}body{width:1080px;height:1920px;text-align:center}h1{font-size:82px;line-height:1.1;font-weight:700;letter-spacing:-.02em;padding:92px 60px 60px;white-space:pre-line}
 .s{width:832px;margin:0 auto;border-radius:52px 52px 0 0;overflow:hidden;box-shadow:0 24px 80px rgba(0,0,0,.28);height:1600px;background:#fff}.s img{width:100%;display:block}</style><h1>${words}</h1><div class=s><img src="${img(f)}"></div>`;
 const shots = [
-  ["store-photos", "01-photos", "Is it working?\nCompare month by month"],
+  ["store-photos", "01-photos", "Is it working? See it\nmonth by month"],
   ["store-camera", "02-camera", "Every photo from\nthe same spot"],
   ["store-today", "03-today", "Know which month\ncounts"],
   ["store-pick", "04-pick", "Let a friend judge,\nwithout the dates"],
